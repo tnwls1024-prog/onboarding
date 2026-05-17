@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Onboarding Journey Map Builder",
+  "description": "A self-diagnostic tool for new hires to visualize and analyze their 3-month onboarding journey with real-time feedback and diagnostic insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
